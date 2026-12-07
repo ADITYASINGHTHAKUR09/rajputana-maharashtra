@@ -35,9 +35,9 @@ This project uses Next.js server features, MongoDB, and NextAuth; GitHub Pages a
 ## Contributors
 
 - [ADITYASINGHTHAKUR09](https://github.com/ADITYASINGHTHAKUR09)
-- Nilesh Rajput
+- [Nilesh Rajput](https://github.com/itsnilesh1)
 
-Nilesh can be added as a GitHub collaborator once his GitHub username is available.
+Nilesh is credited as a co-author on this update. A repository collaborator invitation requires a separate permission change.
 
 ## License
 
